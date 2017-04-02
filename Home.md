@@ -4,10 +4,21 @@ Thymeleafのドキュメントの日本語翻訳プロジェクトへようこ�
 
 https://github.com/thymeleaf/thymeleaf/blob/3.0-master/CONTRIBUTING.markdown
 
-上記の条件で問題なければ、一緒に楽しみましょうー。 @bufferings までツイッターで連絡ください。
+上記の条件で問題なければ、一緒に楽しみましょうー。 @bufferings までツイッターで連絡ください。このORGにメンバーとして追加します。
 
-## 
+## 次に
+
+Githubよくわかってないので適当に使ってますけど、こんな風にしたほうがいいよとかあったら教えてください。
 
 ## ブランチ
 
-devjaブランチ
+こんな感じで進めてみるかな
+
+1. devjaブランチから自分の好きなブランチを切る
+1. devjaブランチに対してpull requestを出す
+1. ぜーんぶ終わったら変更内容を1個のコミットにまとめてmasterブランチにpushする
+1. masterからthymeleaf本家のリポジトリにpull requestを出す
+
+
+
+
