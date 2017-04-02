@@ -25,9 +25,11 @@ Githubよくわかってないので適当に使ってますけど、こんな�
 
 https://github.com/thymeleaf-docs-ja/thymeleaf-docs/projects/1
 
-## 気にする点
+## Rules
 
-[Tips](Tips)
+[Rules](Rules)
 
+## Words
 
+[Words](Words)
 
