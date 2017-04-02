@@ -33,6 +33,8 @@ https://github.com/thymeleaf-docs-ja/thymeleaf-docs/projects/1
 
 [Words](Words)
 
-## あと、これも読んどくと良い
+## Build
+
+gradleとPandoc入れておけば十分かと。参照:
 
 https://github.com/thymeleaf-docs-ja/thymeleaf-docs/blob/devja/README.md
