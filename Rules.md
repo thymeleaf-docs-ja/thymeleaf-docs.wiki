@@ -1,3 +1,5 @@
+特にこだわりがあるわけじゃないので「こうした方が良いと思う」ってのは気軽に言ってください。あと「この部分どうしてこうしてるの？」とかも。
+
 ```
 <!--
 That `prod : ${prods}` attribute value you see above means "for each element in
