@@ -19,6 +19,13 @@ Githubよくわかってないので適当に使ってますけど、こんな�
 1. ぜーんぶ終わったら変更内容を1個のコミットにまとめてmasterブランチにpushする
 1. masterからthymeleaf本家のリポジトリにpull requestを出す
 
+## Project
+
+作ってみた。思いついたタスクをこっちで書いといて、着手する前にIssueにConvertしとくと便利そうかな。
+
+https://github.com/thymeleaf-docs-ja/thymeleaf-docs/projects/1
+
+
 
 
 
