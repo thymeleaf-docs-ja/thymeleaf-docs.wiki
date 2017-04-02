@@ -27,7 +27,7 @@ https://github.com/thymeleaf-docs-ja/thymeleaf-docs/projects/1
 
 ## 気にする点
 
-[Page](Page)
+[Tips](Tips)
 
 
 
