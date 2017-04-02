@@ -6,6 +6,8 @@ https://github.com/thymeleaf/thymeleaf/blob/3.0-master/CONTRIBUTING.markdown
 
 上記の条件で問題なければ、一緒に楽しみましょうー。 @bufferings までツイッターで連絡ください。
 
+## 
+
 ## ブランチ
 
 devjaブランチ
