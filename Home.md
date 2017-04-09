@@ -38,8 +38,10 @@ https://github.com/thymeleaf-docs-ja/thymeleaf-docs/blob/devja/README.md
 
 1. devjaブランチから作業ブランチを切る
 1. devjaブランチに対してpull requestを出す
-1. ぜーんぶ終わったら変更内容を1個のコミットにまとめてmasterブランチにpushする
-1. masterからthymeleaf本家のリポジトリにpull requestを出す
+1. ぜーんぶ終わったら変更内容を1個のコミットにまとめてmasterjaブランチにpushする
+1. masterjaからthymeleaf本家のリポジトリにpull requestを出す
+
+masterはupstreamの追従用のブランチとして使用しようと思う。
 
 ## 進め方：個別
 
