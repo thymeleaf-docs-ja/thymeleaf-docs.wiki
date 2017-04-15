@@ -6,6 +6,7 @@ En | Ja
 --- | ---
 Thymeleaf | Thymeleaf
 Web | ウェブ
+standalone | スタンドアローン
 Dialect | ダイアレクト
 The Standard Dialect | スタンダードダイアレクト
 attribute processors | 属性プロセッサ
