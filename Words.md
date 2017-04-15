@@ -12,6 +12,7 @@ attribute processors | 属性プロセッサ
 Natural Templating | ナチュラルテンプレーティング
 memory | メモリ
 standalone | スタンドアローン
+Conversion Service | コンバージョンサービス
 
 # 一般用語
 
