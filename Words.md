@@ -18,3 +18,4 @@ standalone | スタンドアローン
 En | Ja
 --- | ---
 so | ですので
+A, B, etc | A、Bなど
