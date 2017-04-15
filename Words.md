@@ -1,5 +1,7 @@
 どうするかなーって悩んだりしたやつのメモ
 
+# 技術用語
+
 En | Ja
 --- | ---
 Thymeleaf | Thymeleaf
@@ -9,3 +11,9 @@ The Standard Dialect | スタンダードダイアレクト
 attribute processors | 属性プロセッサ
 Natural Templating | ナチュラルテンプレーティング
 memory | メモリ
+
+# 一般用語
+
+En | Ja
+--- | ---
+so | ですので
