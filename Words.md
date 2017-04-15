@@ -11,6 +11,7 @@ The Standard Dialect | スタンダードダイアレクト
 attribute processors | 属性プロセッサ
 Natural Templating | ナチュラルテンプレーティング
 memory | メモリ
+standalone | スタンドアローン
 
 # 一般用語
 
