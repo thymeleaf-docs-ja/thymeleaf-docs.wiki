@@ -14,6 +14,7 @@ Natural Templating | ナチュラルテンプレーティング
 memory | メモリ
 standalone | スタンドアローン
 Conversion Service | コンバージョンサービス
+expression object | 式オブジェクト
 
 # 一般用語
 
