@@ -23,3 +23,4 @@ so | ですので
 A, B, etc | A、Bなど
 validation | バリデーション
 useful | 有用な
+quote | クォート
