@@ -15,6 +15,7 @@ memory | メモリ
 standalone | スタンドアローン
 Conversion Service | コンバージョンサービス
 expression object | 式オブジェクト
+interface | インターフェイス
 
 # 一般用語
 
