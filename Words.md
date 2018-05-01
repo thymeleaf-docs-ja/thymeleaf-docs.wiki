@@ -16,6 +16,11 @@ standalone | スタンドアローン
 Conversion Service | コンバージョンサービス
 expression object | 式オブジェクト
 interface | インターフェース
+property | プロパティー
+parameter | パラメーター
+resolver | リゾルバー
+utility | ユーティリティー
+signature | シグネチャー
 
 # 一般用語
 
