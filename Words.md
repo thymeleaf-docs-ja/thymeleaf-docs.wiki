@@ -9,13 +9,13 @@ Web | ウェブ
 standalone | スタンドアローン
 Dialect | ダイアレクト
 The Standard Dialect | スタンダードダイアレクト
-attribute processors | 属性プロセッサ
+attribute processors | 属性プロセッサー
 Natural Templating | ナチュラルテンプレーティング
 memory | メモリ
 standalone | スタンドアローン
 Conversion Service | コンバージョンサービス
 expression object | 式オブジェクト
-interface | インターフェイス
+interface | インターフェース
 
 # 一般用語
 
